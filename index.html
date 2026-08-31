@@ -3,65 +3,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Leonardo Oliveira</title>
-
-    <!-- Google Fonts --> 
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,700;0,900;1,300;1,700;1,900&display=swap" rel="stylesheet">
-    <!-- Dev Icon Fonts-->
-        <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-    <!-- CSS do projeto -->
-        <link rel="stylesheet" href="css/styles.css">
-
+    <meta name="description" content="Portfólio de Leonardo Henrique Oliveira: projetos em Python, dados e desenvolvimento web.">
+    <meta property="og:title" content="Leonardo Oliveira | Portfólio">
+    <meta property="og:description" content="Projetos em Python, dados e desenvolvimento web aplicados à engenharia.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://leonardo-h-oliveira.github.io/">
+    <meta property="og:image" content="https://leonardo-h-oliveira.github.io/profile.png">
+    <link rel="canonical" href="https://leonardo-h-oliveira.github.io/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Leonardo Oliveira | Portfólio</title>
 </head>
 <body>
-   <main id="container">  
-        <aside id="bio-container">
-        <h2> Leonardo Oliveira </h2>
-        <img id="bio-image" src="profile.png" alt="Leonardo Oliveira">
-        <p>Olá, meu nome é Leonardo Oliveira, e sou <span class="highlight">Desenvolvedor em Formação.</span></p>
-        <p id="welcome-text">Seja bem vindo!</p>
-        <ul id="social-container">
-            <li><a href="https://www.linkedin.com/in/henryleonardo/" target="_blank"><ion-icon name="logo-linkedin"></ion-icon></a></li>
-            <li><a href="#" target="_blank"><ion-icon name="logo-facebook"></ion-icon></a></li>
-            <li><a href="#" target="_blank"><ion-icon name="logo-instagram"></ion-icon></a></li>
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Ir para o início">Leonardo Oliveira</a>
+        <nav aria-label="Navegação principal">
+            <a href="#projetos">Projetos</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
 
-        </ul>
-        <div id="email-container">
-            <ion-icon name="mail-outline"></ion-icon><a href="mailto:Henry_leonardo@icloud.com">Henry_leonardo@icloud.com</a>
-        </div>
-    </aside>
-    <section id="about-container">
-        <h1 id="name">Leonardo Oliveira</h1>
-        <p id="title"><span class="highlight">Desenvolvedor em Formação</span></p>
-        <p class="description"> Estou desenvolvendo minhas habilidades em programação e criação de aplicações,  buscando construir <span class="highlight">soluções úteis, organizadas e eficientes.</span></p>
-        <a href="#" id="btn-projects"><ion-icon name="share-social-outline"></ion-icon> <span>Ver Projetos</span></a>
-        <h2 id="skills-section-title">Tecnologias e conhecimentos</h2>
-        <p class="description">Tecnologias que estudo e utilizo em meus projetos:</p>
-        <div id="skills-container">
-            <div class="skills-box">
-                <p class="skills-title">Front-End</p>
-                <i class="devicon-html5-plain colored"> </i>
-                <i class="devicon-css3-plain colored"> </i>
-                <i class="devicon-javascript-plain"> </i>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="eyebrow">Python, dados e engenharia</p>
+                <h1>Transformo problemas bem definidos em aplicações que funcionam.</h1>
+                <p class="hero-text">
+                    Sou formado em Ciência e Tecnologia pela UNIFAL-MG, graduando em Engenharia Química e aluno do MBA em Data Science &amp; Analytics da USP/ESALQ. Desenvolvo projetos que combinam programação, análise e organização de processos.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projetos">Conhecer os projetos</a>
+                    <a class="button button-secondary" href="https://github.com/leonardo-h-oliveira" target="_blank" rel="noreferrer">Ver GitHub</a>
+                </div>
             </div>
-            <div class="skills-box">
-                <p class="skills-title">Back-End</p>
-                <i class="devicon-python-plain colored"> </i>
-                <i class="devicon-php-plain colored"> </i>
-                <i class="devicon-c-plain colored"> </i>
-            </div>
-            <div class="skills-box">
-                <p class="skills-title">Databases</p>
-                <i class="devicon-postgresql-plain colored"></i>
-                <i class="devicon-firebase-plain colored"></i>
-                <i class="devicon-mysql-plain colored"></i>
-            </div>
-        </div>
 
-                
-    </section>
+            <aside class="profile-card" aria-label="Resumo profissional">
+                <img src="profile.png" alt="Leonardo Henrique Oliveira">
+                <div>
+                    <strong>Leonardo Henrique Oliveira</strong>
+                    <span>Alfenas, Minas Gerais</span>
+                </div>
+                <ul>
+                    <li>Ciência e Tecnologia — UNIFAL-MG</li>
+                    <li>Engenharia Química — UNIFAL-MG</li>
+                    <li>MBA em Data Science &amp; Analytics — USP/ESALQ</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="section" id="projetos">
+            <div class="section-heading">
+                <p class="eyebrow">Projetos selecionados</p>
+                <h2>Trabalhos com escopo e resultado verificáveis</h2>
+            </div>
+
+            <article class="project project-featured">
+                <div class="project-number">01</div>
+                <div class="project-body">
+                    <div class="project-title-row">
+                        <h3>Smart Carpool</h3>
+                        <span class="status">Publicado</span>
+                    </div>
+                    <p>
+                        Aplicação web para organizar caronas universitárias. Motoristas publicam trajetos e gerenciam solicitações; passageiros buscam viagens e acompanham a negociação da vaga.
+                    </p>
+                    <ul class="project-details">
+                        <li>Autenticação, perfis, veículos, caronas e solicitações</li>
+                        <li>Regras de privacidade para telefone e placa</li>
+                        <li>PostgreSQL, migrações e 18 testes automatizados</li>
+                        <li>Fluxos validados manualmente com diferentes usuários</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://smart-carpool-7ltw.onrender.com" target="_blank" rel="noreferrer">Abrir demonstração</a>
+                        <a href="https://github.com/leonardo-h-oliveira/smart-carpool" target="_blank" rel="noreferrer">Ver código e documentação</a>
+                    </div>
+                    <p class="project-note">A hospedagem gratuita pode levar cerca de um minuto para iniciar no primeiro acesso.</p>
+                </div>
+            </article>
+
+            <div class="project-grid">
+                <article class="project">
+                    <div class="project-number">02</div>
+                    <div class="project-body">
+                        <h3>UniCar</h3>
+                        <p>
+                            Trabalho de Conclusão de Curso sobre caronas na comunidade universitária. Reúne requisitos, fluxos, regras de negócio e a base conceitual que deu origem ao Smart Carpool.
+                        </p>
+                        <a class="text-link" href="https://github.com/leonardo-h-oliveira/unicar-app-caronas" target="_blank" rel="noreferrer">Ver repositório</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-number">03</div>
+                    <div class="project-body">
+                        <h3>Recursos Computacionais com Python</h3>
+                        <p>
+                            Exercícios e exemplos ligados às disciplinas de Recursos Computacionais I, II e III, nas quais atuei como monitor durante a graduação.
+                        </p>
+                        <a class="text-link" href="https://github.com/leonardo-h-oliveira/python-recursos-computacionais" target="_blank" rel="noreferrer">Ver repositório</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section split-section" id="experiencia">
+            <div class="section-heading">
+                <p class="eyebrow">Experiência acadêmica</p>
+                <h2>Ensino e resolução de problemas</h2>
+            </div>
+            <div class="experience-copy">
+                <p>
+                    Como monitor de Recursos Computacionais I, II e III na UNIFAL-MG, acompanhei estudantes em lógica de programação, Python e aplicações computacionais voltadas à engenharia.
+                </p>
+                <p>
+                    Essa experiência fortaleceu minha capacidade de explicar conceitos, investigar erros e organizar soluções de forma compreensível — habilidades que também aplico no desenvolvimento e na análise de dados.
+                </p>
+            </div>
+        </section>
+
+        <section class="section skills-section" aria-labelledby="conhecimentos-title">
+            <div class="section-heading">
+                <p class="eyebrow">Conhecimentos aplicados</p>
+                <h2 id="conhecimentos-title">Ferramentas presentes nos projetos</h2>
+            </div>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>Pandas</li>
+                <li>FastAPI</li>
+                <li>SQLAlchemy</li>
+                <li>PostgreSQL</li>
+                <li>HTML e CSS</li>
+                <li>JavaScript</li>
+                <li>Git e GitHub</li>
+                <li>Testes automatizados</li>
+            </ul>
+        </section>
+
+        <section class="contact" id="contato">
+            <p class="eyebrow">Contato</p>
+            <h2>Disponível para oportunidades de nível inicial e projetos.</h2>
+            <p>Tenho interesse em análise de dados, desenvolvimento Python e sistemas, com preferência por trabalho remoto.</p>
+            <div class="contact-links">
+                <a href="mailto:Henry_leonardo@icloud.com">Henry_leonardo@icloud.com</a>
+                <a href="https://www.linkedin.com/in/henryleonardo/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="https://github.com/leonardo-h-oliveira" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+        </section>
     </main>
-    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+    <footer>
+        <p>Leonardo Henrique Oliveira</p>
+        <a href="#inicio">Voltar ao início</a>
+    </footer>
 </body>
 </html>
