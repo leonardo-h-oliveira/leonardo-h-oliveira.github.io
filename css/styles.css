@@ -215,9 +215,7 @@ h2 {
 }
 
 .project {
-    display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 20px;
+    display: block;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 8px;
@@ -226,13 +224,6 @@ h2 {
 
 .project-featured {
     margin-bottom: 24px;
-}
-
-.project-number {
-    color: var(--accent);
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
 }
 
 .project-title-row {
@@ -299,7 +290,7 @@ h3 {
 }
 
 .project-grid .project {
-    grid-template-columns: 38px 1fr;
+    display: block;
 }
 
 .project-grid .project-body {
