@@ -1,11 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Leonardo Henrique Oliveira's portfolio: practical projects in Python, data and web development.">
-    <meta property="og:title" content="Leonardo Oliveira | Portfolio">
-    <meta property="og:description" content="Practical projects in Python, data and web development.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Leonardo Henrique Oliveira: backend Python, projetos com FastAPI e materiais da monitoria na UNIFAL-MG.">
+    <meta property="og:title" content="Leonardo Henrique Oliveira | Backend Python">
+    <meta property="og:description" content="Projetos com FastAPI e materiais de monitoria de Python.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://leonardo-h-oliveira.github.io/">
     <meta property="og:image" content="https://leonardo-h-oliveira.github.io/profile.png">
@@ -14,73 +14,71 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <title>Leonardo Oliveira | Portfolio</title>
+    <title>Leonardo Henrique Oliveira | Backend Python</title>
 </head>
 <body>
     <header class="site-header">
-        <a class="brand" href="#home" aria-label="Go to the top">Leonardo Oliveira</a>
-        <nav aria-label="Main navigation">
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
+        <a class="brand" href="#home">Leonardo Oliveira</a>
+        <nav aria-label="Navegação principal">
+            <a href="#projetos">Projetos</a>
+            <a href="#monitoria">Monitoria</a>
+            <a href="#contato">Contato</a>
         </nav>
     </header>
 
     <main>
         <section class="hero" id="home">
             <div class="hero-content">
-                <p class="eyebrow">Python, data and engineering</p>
-                <h1>I build practical software around well-defined problems.</h1>
+                <p class="eyebrow">Python · APIs REST · SQL</p>
+                <h1>Backend Python Júnior</h1>
                 <p class="hero-text">
-                    I hold a degree in Science and Technology from UNIFAL-MG, study Chemical Engineering and am currently pursuing an MBA in Data Science &amp; Analytics at USP/ESALQ. At UNIFAL-MG, I was a teaching assistant for Computational Resources I, II and III, helping students with Python and programming logic.
+                    Sou Leonardo Henrique Oliveira. Fui monitor de Recursos Computacionais I, II e III na UNIFAL-MG, ajudando estudantes com Python, lógica de programação e resolução de problemas. Hoje estudo desenvolvimento de APIs com FastAPI, PostgreSQL e testes automatizados e busco uma oportunidade remota como júnior.
                 </p>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="#projects">View projects</a>
-                    <a class="button button-secondary" href="https://github.com/leonardo-h-oliveira" target="_blank" rel="noreferrer">Open GitHub</a>
+                    <a class="button button-primary" href="#projetos">Ver projetos e código</a>
+                    <a class="button button-secondary" href="https://www.linkedin.com/in/henryleonardo/">LinkedIn</a>
                 </div>
             </div>
 
-            <aside class="profile-card" aria-label="Professional summary">
-                <img src="profile.png" alt="Leonardo Henrique Oliveira">
+            <aside class="profile-card" aria-label="Resumo profissional">
+                <img src="profile.png" alt="Leonardo Henrique Oliveira" width="96" height="96">
                 <div>
                     <strong>Leonardo Henrique Oliveira</strong>
-                    <span>Alfenas, Minas Gerais, Brazil</span>
+                    <span>Minas Gerais, Brasil</span>
                 </div>
                 <ul>
-                    <li>Science and Technology — UNIFAL-MG</li>
-                    <li>Chemical Engineering — UNIFAL-MG</li>
-                    <li>MBA in Data Science &amp; Analytics — USP/ESALQ</li>
-                    <li>Open to remote entry-level opportunities</li>
+                    <li>Ciência e Tecnologia · UNIFAL-MG</li>
+                    <li>MBA em Data Science &amp; Analytics · USP/ESALQ</li>
+                    <li>TCC em andamento: detecção de falhas em válvulas</li>
                 </ul>
             </aside>
         </section>
 
-        <section class="section" id="projects">
+        <section class="section" id="projetos">
             <div class="section-heading">
-                <p class="eyebrow">Selected projects</p>
-                <h2>Software built for different stages of my learning</h2>
+                <p class="eyebrow">Portfólio técnico</p>
+                <h2>Projetos selecionados</h2>
             </div>
 
             <article class="project project-featured">
                 <div class="project-body">
                     <div class="project-title-row">
                         <h3>Smart Carpool</h3>
-                        <span class="status">Live</span>
+                        <span class="status">Demo publicada</span>
                     </div>
-                    <p>
-                        A published web application where drivers offer university rides and passengers request available seats. It has its own codebase and addresses the university mobility problem studied in the academic UniCar prototype.
-                    </p>
+                    <p>Aplicação de caronas universitárias: motoristas publicam trajetos e passageiros solicitam vagas.</p>
                     <ul class="project-details">
-                        <li>Authentication, profiles, vehicles, rides and booking requests</li>
-                        <li>Privacy rules for phone numbers and license plates</li>
-                        <li>PostgreSQL, database migrations and 18 automated tests</li>
-                        <li>Published demo with separate driver and passenger accounts</li>
+                        <li><strong>Tecnologias:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL e Alembic.</li>
+                        <li><strong>Regra para explorar:</strong> a aprovação de uma solicitação verifica e atualiza a disponibilidade de vagas no banco.</li>
+                        <li><strong>Testes:</strong> a suíte atual usa SQLite para checar regras de reserva, cancelamento e privacidade.</li>
                     </ul>
                     <div class="project-links">
-                        <a href="https://smart-carpool-7ltw.onrender.com" target="_blank" rel="noreferrer">Open live demo</a>
-                        <a href="https://github.com/leonardo-h-oliveira/smart-carpool" target="_blank" rel="noreferrer">View code and documentation</a>
+                        <a href="https://github.com/leonardo-h-oliveira/smart-carpool">Repositório e instruções</a>
+                        <a href="https://github.com/leonardo-h-oliveira/smart-carpool/blob/main/app/main.py#L242-L274">Ver regra de aprovação</a>
+                        <a href="https://github.com/leonardo-h-oliveira/smart-carpool/blob/main/tests/test_app.py">Ver testes</a>
+                        <a href="https://smart-carpool-7ltw.onrender.com/">Abrir demo</a>
                     </div>
-                    <p class="project-note">The free hosting service may take about one minute to start after a period of inactivity.</p>
+                    <p class="project-note">A primeira abertura da demo pode demorar cerca de um minuto enquanto o servidor inicia.</p>
                 </div>
             </article>
 
@@ -89,103 +87,59 @@
                     <div class="project-body">
                         <div class="project-title-row">
                             <h3>Sushi App</h3>
-                            <span class="status">MVP in validation</span>
+                            <span class="status">MVP em validação</span>
                         </div>
-                        <p>A mobile-first ordering application for a local restaurant, with a menu, cart, delivery or pickup, order tracking and a staff area. The MVP is undergoing release validation.</p>
+                        <p>Sistema de pedidos para restaurante, com cardápio, carrinho e painel da equipe. Exemplo de regra: o backend recalcula o preço antes de aceitar um pedido e solicita nova confirmação quando o total mudou.</p>
                         <div class="project-links">
-                            <a href="https://github.com/leonardo-h-oliveira/sushi-app" target="_blank" rel="noreferrer">View repository</a>
+                            <a href="https://github.com/leonardo-h-oliveira/sushi-app">Repositório e instruções</a>
+                            <a href="https://github.com/leonardo-h-oliveira/sushi-app/blob/main/backend/tests/test_store_settings.py#L126-L147">Ver teste de mudança de preço</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="project">
                     <div class="project-body">
-                        <h3>Task Manager</h3>
-                        <p>
-                            A responsive task manager with priorities, due dates, recurring tasks, search, filters and local browser storage. The public demo starts empty and keeps each person's data on their own device.
-                        </p>
-                        <div class="project-links">
-                            <a href="https://leonardo-h-oliveira.github.io/task-manager/" target="_blank" rel="noreferrer">Open live demo</a>
-                            <a href="https://github.com/leonardo-h-oliveira/task-manager" target="_blank" rel="noreferrer">View repository</a>
+                        <div class="project-title-row">
+                            <h3>UniCar</h3>
+                            <span class="status">TCC em coautoria</span>
                         </div>
-                    </div>
-                </article>
-
-                <article class="project">
-                    <div class="project-body">
-                        <h3>UniCar</h3>
-                        <p>
-                            An Android prototype created with Bruna Helena Antonialli Gomes for our undergraduate final project at UNIFAL-MG. Built with MIT App Inventor and Firebase, it explored login, ride offers, boarding points and contact through WhatsApp. It was an academic prototype, not a production application.
-                        </p>
+                        <p>Protótipo acadêmico para caronas universitárias, feito com MIT App Inventor e Firebase. O Smart Carpool explora o mesmo problema, mas tem código próprio.</p>
                         <div class="project-links">
-                            <a href="https://github.com/leonardo-h-oliveira/unicar-app-caronas" target="_blank" rel="noreferrer">View project record</a>
-                            <a href="https://github.com/leonardo-h-oliveira/unicar-app-caronas/blob/main/docs/UniCar_TCC_public.pdf" target="_blank" rel="noreferrer">Read the final project</a>
-                            <a href="https://smart-carpool-7ltw.onrender.com" target="_blank" rel="noreferrer">Smart Carpool is a separate project</a>
+                            <a href="https://github.com/leonardo-h-oliveira/unicar-app-caronas">Ver registro do TCC</a>
                         </div>
-                    </div>
-                </article>
-
-                <article class="project">
-                    <div class="project-body">
-                        <h3>Computational Resources with Python</h3>
-                        <p>
-                            Exercises and examples connected to the three Computational Resources courses for which I worked as a teaching assistant during university.
-                        </p>
-                        <a class="text-link" href="https://github.com/leonardo-h-oliveira/python-recursos-computacionais" target="_blank" rel="noreferrer">View repository</a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section class="section split-section" id="experience">
+        <section class="section split-section" id="monitoria">
             <div class="section-heading">
-                <p class="eyebrow">Academic experience</p>
-                <h2>Teaching and problem solving</h2>
+                <p class="eyebrow">Experiência acadêmica</p>
+                <h2>Monitoria de Python</h2>
             </div>
             <div class="experience-copy">
-                <p>
-                    As a teaching assistant for Computational Resources I, II and III at UNIFAL-MG, I supported students with programming logic, Python and computational applications for engineering.
-                </p>
-                <p>
-                    The role required me to explain concepts, investigate errors and organize solutions clearly. I use the same approach when developing software and working with data.
-                </p>
+                <p>Na UNIFAL-MG, acompanhei estudantes de Recursos Computacionais I, II e III na leitura de código, na identificação de erros e na resolução de exercícios. O repositório reúne exemplos de fundamentos, estruturas de dados e exercícios resolvidos.</p>
+                <div class="project-links">
+                    <a href="https://github.com/leonardo-h-oliveira/python-recursos-computacionais">Ver materiais da monitoria</a>
+                    <a href="https://github.com/leonardo-h-oliveira/python-recursos-computacionais/blob/main/06_ecercicios_resolvidos/ex001_media_notas.py">Ver exercício de média de notas</a>
+                </div>
             </div>
         </section>
 
-        <section class="section skills-section" aria-labelledby="skills-title">
-            <div class="section-heading">
-                <p class="eyebrow">Applied knowledge</p>
-                <h2 id="skills-title">Tools used in coursework and projects</h2>
-            </div>
-            <ul class="skills-list">
-                <li>Python</li>
-                <li>SQL</li>
-                <li>Pandas</li>
-                <li>FastAPI</li>
-                <li>SQLAlchemy</li>
-                <li>PostgreSQL</li>
-                <li>HTML and CSS</li>
-                <li>JavaScript</li>
-                <li>Git and GitHub</li>
-                <li>Automated testing</li>
-            </ul>
-        </section>
-
-        <section class="contact" id="contact">
-            <p class="eyebrow">Contact</p>
-            <h2>Available for entry-level roles and practical projects.</h2>
-            <p>I am seeking an entry-level role in Python development, with a preference for remote work.</p>
+        <section class="contact" id="contato">
+            <p class="eyebrow">Contato</p>
+            <h2>Busco uma oportunidade remota em backend Python.</h2>
             <div class="contact-links">
-                <a href="mailto:Henry_leonardo@icloud.com">Henry_leonardo@icloud.com</a>
-                <a href="https://www.linkedin.com/in/henryleonardo/" target="_blank" rel="noreferrer">LinkedIn</a>
-                <a href="https://github.com/leonardo-h-oliveira" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/henryleonardo/">LinkedIn</a>
+                <a href="https://github.com/leonardo-h-oliveira">GitHub</a>
+                <a href="mailto:Henry_leonardo@icloud.com">E-mail</a>
             </div>
         </section>
     </main>
 
     <footer>
         <p>Leonardo Henrique Oliveira</p>
-        <a href="#home">Back to top</a>
+        <a href="#home">Voltar ao topo</a>
     </footer>
 </body>
 </html>
